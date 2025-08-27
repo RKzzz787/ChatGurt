@@ -1,0 +1,4 @@
+    DISCORD_TOKEN = "MTQxMDM0ODMzODg1NDg4NzYxNA.Gy_5RC.JYgTtFV_W4hBevvmNhswEpZC6v2V4-ENrHbv1c"
+    GROQ_API_KEYS = [
+        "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",
+        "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",  # Opcional: más keys para más requests
